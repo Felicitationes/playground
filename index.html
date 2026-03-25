@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekly Meeting Insights</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Weekly Meeting Insights</h1>
+        <p>
+          Paste this week's meeting notes to get a concise summary, top 3
+          learnings, and specific improvement suggestions.
+        </p>
+      </header>
+
+      <section class="panel input-panel">
+        <h2>Input: This Week's Meetings</h2>
+        <p class="muted">
+          One meeting note per line works best. Include decisions, blockers,
+          outcomes, and action items.
+        </p>
+        <textarea id="meetingNotes" rows="10" aria-label="Meeting notes input">
+Product sync: We decided to simplify onboarding from 7 steps to 4 after user feedback.
+Engineering standup: Blocker on API latency remains unresolved; owner assigned to Priya by Friday.
+Customer call: Users requested better export filters and faster dashboard load times.
+Retro: We learned that unclear owners caused two follow-ups to slip this week.
+Planning: Team agreed to lock scope by Tuesday before sprint kickoff.
+        </textarea>
+        <button id="analyzeBtn" type="button">Analyze Meetings</button>
+      </section>
+
+      <section class="panel" id="summarySection">
+        <h2>This Week's Meeting Summary</h2>
+        <p id="summaryText"></p>
+      </section>
+
+      <section class="panel" id="learningsSection">
+        <h2>Top 3 Learnings / Facts</h2>
+        <ol id="learningsList"></ol>
+      </section>
+
+      <section class="panel" id="improvementSection">
+        <h2>What to Improve in Meetings</h2>
+        <ul id="improvementList"></ul>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
